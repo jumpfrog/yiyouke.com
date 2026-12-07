@@ -4,12 +4,12 @@ Yiyouke is an English-language research guide to tertiary hospitals, internation
 
 ## Primary sections
 
-- https://www.yiyouke.com/provinces/: province-level hospital and city coverage
-- https://www.yiyouke.com/cities/: city medical travel guides, including hospitals, costs, local food and attractions
-- https://www.yiyouke.com/hospitals/: tertiary hospital profiles, campuses and departments
-- https://www.yiyouke.com/conditions/: condition guides covering Western and TCM approaches
-- https://www.yiyouke.com/doctors/: published specialist profiles
-- https://www.yiyouke.com/sitemap/: human-readable site map
+- https://yiyouke.com/provinces/: province-level hospital and city coverage
+- https://yiyouke.com/cities/: city medical travel guides, including hospitals, costs, local food and attractions
+- https://yiyouke.com/hospitals/: tertiary hospital profiles, campuses and departments
+- https://yiyouke.com/conditions/: condition guides covering Western and TCM approaches
+- https://yiyouke.com/doctors/: published specialist profiles
+- https://yiyouke.com/sitemap/: human-readable site map
 
 ## Coverage
 
@@ -19,4 +19,4 @@ China: Jiangsu, Zhejiang, Shanghai, Shandong and Anhui. Current coverage include
 
 Hospital facts, department lists and doctor profiles are compiled from official hospital pages, public health-commission notices and medical directories. Each medical record carries an update date. General treatment information is educational and is not medical advice. Confirm current services, prices and clinician schedules directly with the hospital before travelling.
 
-Contact: https://www.yiyouke.com/contact/
+Contact: https://yiyouke.com/contact/

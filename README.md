@@ -3,7 +3,7 @@
 Generated static output for **https://www.yiyouke.com**.
 
 - Source repository: https://github.com/jumpfrog/yiyouke
-- Production site: https://www.yiyouke.com
+- Production site: https://yiyouke.com
 - Image origin: https://img.yiyouke.com
 - Build output: 13,341 HTML pages
 - XML sitemap: 12,470 URLs
