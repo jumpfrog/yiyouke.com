@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%" viewBox="455 -1230 1560 975">
+ <title>Hipertenzijos diagrama chart</title>
+ <desc>Diastolinio ir sistolinio kraujospūdžio diagrama (pagal European Society of Cardiology ir European Society of Hypertension), su klasifikacijomis bei diapazonais vaikams. Darbas: CMG Lee.</desc>
+ <style type="text/css">
+.main   { font-family:Helvetica,Arial,sans-serif; font-size:40px; text-anchor:middle;
+          fill:#000000; stroke:none; stroke-linecap:round; }
+.grid   { stroke:#000000; stroke-opacity:0.2; }
+text    { stroke:none; fill-opacity:1; }
+ </style>
+ <defs>
+  <pattern id="pattern_grid_5" patternUnits="userSpaceOnUse" width="50" height="50">
+   <rect x="0" y="0" width="50" height="50" class="grid" fill="none"/>
+  </pattern>
+  <pattern id="pattern_grid_10" patternUnits="userSpaceOnUse" width="100" height="100">
+   <rect x="0" y="0" width="100" height="100" class="grid" fill="url(#pattern_grid_5)"/>
+  </pattern>
+  <pattern id="pattern_grid_50" patternUnits="userSpaceOnUse" width="500" height="500">
+   <rect x="0" y="0" width="500" height="500" class="grid" fill="url(#pattern_grid_10)"/>
+  </pattern>
+  <pattern id="pattern_hatch" patternUnits="userSpaceOnUse" width="20" height="20">
+   <path d="M -10,20 l 30,-30 M 0,30 l 30,-30" stroke="#000000"/>
+  </pattern>
+ </defs>
+ <circle cx="0" cy="0" r="99999" fill="#ffffff"/>
+ <g class="main">
+  <text x="550" y="-1100" dy="0.7ex">110</text>
+  <text x="550" y="-1000" dy="0.7ex">100</text>
+  <text x="550" y="-900" dy="0.7ex">90</text>
+  <text x="550" y="-800" dy="0.7ex">80</text>
+  <text x="550" y="-700" dy="0.7ex">70</text>
+  <text x="550" y="-600" dy="0.7ex">60</text>
+  <text x="550" y="-500" dy="0.7ex">50</text>
+  <text x="700" y="-360" dy="0.7ex">70</text>
+  <text x="800" y="-360" dy="0.7ex">80</text>
+  <text x="900" y="-360" dy="0.7ex">90</text>
+  <text x="1000" y="-360" dy="0.7ex">100</text>
+  <text x="1100" y="-360" dy="0.7ex">110</text>
+  <text x="1200" y="-360" dy="0.7ex">120</text>
+  <text x="1300" y="-360" dy="0.7ex">130</text>
+  <text x="1400" y="-360" dy="0.7ex">140</text>
+  <text x="1500" y="-360" dy="0.7ex">150</text>
+  <text x="1600" y="-360" dy="0.7ex">160</text>
+  <text x="1700" y="-360" dy="0.7ex">170</text>
+  <text x="1800" y="-360" dy="0.7ex">180</text>
+  <text x="1900" y="-360" dy="0.7ex">190</text>
+  <text x="1250" y="-300" dy="0.7ex">Sistolinis kraujospūdis (mm Hg)</text>
+  <text x="800" y="482" dy="0.7ex" transform="rotate(270)">Diastolinis kraujospūdis (mm Hg)</text>
+  <g text-anchor="start">
+   <rect x="600" y="-1200" width="1400" height="800" fill="#ff6600"/><text x="1210" y="-1150" dy="0.7ex">Hipertenzija (III stadija)</text>
+   <rect x="600" y="-1100" width="1200" height="700" fill="#ff9900"/><text x="1110" y="-1050" dy="0.7ex">Hipertenzija (II stadija)</text>
+   <rect x="600" y="-1000" width="1000" height="600" fill="#ffcc00"/><text x="1010" y="-950" dy="0.7ex">Hipertenzija (I stadija)</text>
+   <rect x="600" y="-900" width="800" height="500" fill="#00ffcc"/><text x="1010" y="-880" dy="0.7ex">Aukštas normalus</text>
+   <rect x="600" y="-850" width="700" height="450" fill="#99ffff"/><text x="1010" y="-830" dy="0.7ex">Normalus</text>
+   <rect x="600" y="-800" width="600" height="400" fill="#ffffff"/><text x="1010" y="-750" dy="0.7ex">Optimalus</text>
+   <path d="M 600,-1200 H 900 V -600 H 2000 V -400 H 600" fill="#ccccff"/><text x="660" y="-450" dy="0.7ex">Hipotenzija</text>
+   <path d="M 600,-600 v -600 h 600 z" fill-opacity="0.8" fill="#ffffff" stroke="#cc0099"/><text x="650" y="-1100" dy="0.7ex">Neįmanoma</text>
+   <rect x="1400" y="-900" width="600" height="500" fill="url(#pattern_hatch)" stroke="#000000" stroke-width="4"/>
+  </g>
+  <g font-style="italic" transform="translate(1700,-675)">
+   <text x="0" y="-150" dy="0.7ex">Izoliuota sistolinė hipertenzija</text>
+   <text x="0" y="-100" dy="0.7ex">hypertension</text>
+   <text x="-200" y="0" dy="0.7ex">I stadija</text>
+   <text x="0" y="0" dy="0.7ex">II stadija</text>
+   <text x="200" y="0" dy="0.7ex">III stadija</text>
+  </g>
+  <g font-weight="bold" text-anchor="end" fill-opacity="0.1" stroke="#000000" stroke-width="8" stroke-dasharray="1,19">
+   <rect x="750" y="-700" width="250" height="200"/><text x="745" y="-570" dy="0.7ex">0–1 m.</text>
+   <rect x="800" y="-800" width="300" height="300"/><text x="795" y="-750" dy="0.7ex">1–5 m.</text>
+   <rect x="850" y="-800" width="350" height="300"/><text x="1300" y="-470" dy="0.7ex">6–12 m.</text>
+   <rect x="950" y="-900" width="450" height="300"/><text x="1390" y="-570" dy="0.7ex">13–18 m.</text>
+  </g>
+  <rect x="600" y="-1200" width="1400" height="800" fill="url(#pattern_grid_50)" stroke="#000000"/>
+ </g>
+</svg>
